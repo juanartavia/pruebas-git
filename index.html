@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Pruebas Git</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Proyecto de Pruebas Git</h1>
+            <p>Un espacio para practicar control de versiones con Git</p>
+        </header>
+
+        <button id="btn-accion" class="btn-primary">Haz clic aquí</button>
+        <p id="mensaje"></p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="value" id="contador">0</div>
+                <div class="label">Clics</div>
+            </div>
+            <div class="stat-card">
+                <div class="value">3</div>
+                <div class="label">Commits</div>
+            </div>
+            <div class="stat-card">
+                <div class="value">1</div>
+                <div class="label">Rama</div>
+            </div>
+        </div>
+
+        <p class="section-title">Comandos Git esenciales</p>
+        <div class="git-commands">
+            <div class="cmd-item">
+                <code>git init</code>
+                <span>Inicializar repositorio</span>
+            </div>
+            <div class="cmd-item">
+                <code>git clone &lt;url&gt;</code>
+                <span>Clonar repositorio</span>
+            </div>
+            <div class="cmd-item">
+                <code>git add .</code>
+                <span>Agregar cambios</span>
+            </div>
+            <div class="cmd-item">
+                <code>git commit -m ""</code>
+                <span>Guardar cambios</span>
+            </div>
+            <div class="cmd-item">
+                <code>git push</code>
+                <span>Subir al remoto</span>
+            </div>
+            <div class="cmd-item">
+                <code>git pull</code>
+                <span>Traer cambios</span>
+            </div>
+            <div class="cmd-item">
+                <code>git branch</code>
+                <span>Ver ramas</span>
+            </div>
+            <div class="cmd-item">
+                <code>git status</code>
+                <span>Ver estado actual</span>
+            </div>
+        </div>
+
+        <footer>
+            Proyecto de práctica &mdash; Git es genial 🚀
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
